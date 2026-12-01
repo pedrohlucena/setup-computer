@@ -35,6 +35,10 @@ winget install -e --id OBSProject.OBSStudio
 
 winget install -e --id Elgato.Studio
 
+# Games
+
+winget install -e --id PlayStation.PlayStationAccessories
+
 # Uninstalls
 
 winget uninstall -e --id Microsoft.365Copilot
