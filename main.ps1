@@ -28,3 +28,7 @@ winget install -e --id splode.pomotroid
 # Accessories
 
 winget install -e --id SteelSeries.GG
+
+# Livestreaming
+
+winget install -e --id OBSProject.OBSStudio
