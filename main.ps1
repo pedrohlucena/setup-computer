@@ -10,3 +10,5 @@ winget install -e --id Microsoft.VisualStudioCode
 
 winget install -e --id Microsoft.WSL
 wsl --install
+
+winget install -e --id Google.AndroidStudio
