@@ -32,3 +32,7 @@ winget install -e --id SteelSeries.GG
 # Livestreaming
 
 winget install -e --id OBSProject.OBSStudio
+
+# Uninstalls
+
+winget uninstall -e --id Microsoft.365Copilot
