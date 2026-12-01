@@ -7,3 +7,6 @@ winget install -e --id Mozilla.Firefox
 # Dev
 
 winget install -e --id Microsoft.VisualStudioCode
+
+winget install -e --id Microsoft.WSL
+wsl --install
