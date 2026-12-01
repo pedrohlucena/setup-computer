@@ -13,6 +13,8 @@ wsl --install
 
 winget install -e --id Google.AndroidStudio
 
+winget install -e --id Git.Git
+
 # Work
 
 winget install -e --id SlackTechnologies.Slack
