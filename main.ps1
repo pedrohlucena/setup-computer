@@ -33,6 +33,8 @@ winget install -e --id SteelSeries.GG
 
 winget install -e --id OBSProject.OBSStudio
 
+winget install -e --id Elgato.Studio
+
 # Uninstalls
 
 winget uninstall -e --id Microsoft.365Copilot
