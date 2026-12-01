@@ -16,3 +16,11 @@ winget install -e --id Google.AndroidStudio
 # Work
 
 winget install -e --id SlackTechnologies.Slack
+
+# Productivity
+
+winget install -e --id splode.pomotroid
+
+# Games/Livestreaming
+
+winget install -e --id Discord.Discord
