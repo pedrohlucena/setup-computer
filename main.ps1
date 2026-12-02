@@ -35,6 +35,8 @@ winget install -e --id OBSProject.OBSStudio
 
 winget install -e --id Elgato.Studio
 
+winget install --id dev47apps.DroidCam
+
 # Games
 
 winget install -e --id PlayStation.PlayStationAccessories
