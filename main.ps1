@@ -15,6 +15,8 @@ winget install -e --id Google.AndroidStudio
 
 winget install -e --id Git.Git
 
+winget install -e --id MongoDB.Compass.Full
+
 # Communication
 
 winget install -e --id SlackTechnologies.Slack
