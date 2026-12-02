@@ -7,3 +7,5 @@
 [] Clone Repositories
 
 [] Set Up Task Bar
+
+[] Set up Gmail Accounts at Chrome
