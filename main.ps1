@@ -53,3 +53,6 @@ winget uninstall "Microsoft 365 Copilot"
 # Config Operating System
 
 Set-ItemProperty -Path "HKCU:\Software\Microsoft\Clipboard" -Name "EnableClipboardHistory" -Value 1 -Type DWord
+
+Set-Service w32time -StartupType Automatic
+w32tm /resync
