@@ -45,7 +45,8 @@ winget install -e --id PlayStation.PlayStationAccessories
 
 # Uninstalls
 
-winget uninstall -e --id Microsoft.365Copilot
+Get-AppxPackage *Microsoft.Copilot* | Remove-AppxPackage
+winget uninstall "Microsoft 365 Copilot"
 
 # Config Operating System
 
