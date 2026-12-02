@@ -44,3 +44,7 @@ winget install -e --id PlayStation.PlayStationAccessories
 # Uninstalls
 
 winget uninstall -e --id Microsoft.365Copilot
+
+# Config Operating System
+
+Set-ItemProperty -Path "HKCU:\Software\Microsoft\Clipboard" -Name "EnableClipboardHistory" -Value 1 -Type DWord
