@@ -9,3 +9,13 @@
 [] Set Up Task Bar
 
 [] Set up Gmail Accounts at Chrome
+
+[] Set Up Startup Apps
+- Gerenciador de tarefas
+- Chrome
+- Firefox
+- Terminal
+- Pomotroid
+- Terminal
+- Slack
+- ... (Others)
