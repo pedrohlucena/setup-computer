@@ -19,3 +19,5 @@
 - Terminal
 - Slack
 - ... (Others)
+
+[] Set Ubuntu as default terminal profile
