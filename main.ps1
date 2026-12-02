@@ -39,9 +39,11 @@ winget install -e --id Elgato.Studio
 
 winget install --id dev47apps.DroidCam
 
-# Games
+# Play
 
 winget install -e --id PlayStation.PlayStationAccessories
+
+winget install --id Spotify.Spotify
 
 # Uninstalls
 
