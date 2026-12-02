@@ -56,3 +56,5 @@ Set-ItemProperty -Path "HKCU:\Software\Microsoft\Clipboard" -Name "EnableClipboa
 
 Set-Service w32time -StartupType Automatic
 w32tm /resync
+
+DisplaySwitch.exe /extend
