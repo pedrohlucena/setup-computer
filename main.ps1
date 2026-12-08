@@ -29,6 +29,8 @@ winget install -e --id splode.pomotroid
 
 winget install -e --id SteelSeries.GG
 
+winget install -e --id RazerInc.RazerInstaller.Synapse4
+
 # Livestreaming
 
 winget install -e --id OBSProject.OBSStudio
