@@ -48,7 +48,6 @@ winget install --id Spotify.Spotify
 # Uninstalls
 
 Get-AppxPackage *Microsoft.Copilot* | Remove-AppxPackage
-winget uninstall "Microsoft 365 Copilot"
 
 # Config Operating System
 
