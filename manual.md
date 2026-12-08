@@ -21,3 +21,5 @@
 - ... (Others)
 
 [] Set Ubuntu as default terminal profile
+
+[] Pair Bluetooth devices
