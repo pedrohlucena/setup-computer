@@ -23,3 +23,5 @@
 [] Set Ubuntu as default terminal profile
 
 [] Pair Bluetooth devices
+
+[] Set Google Chrome as default browser
