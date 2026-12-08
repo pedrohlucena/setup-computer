@@ -39,6 +39,8 @@ winget install --id dev47apps.DroidCam
 
 # Play
 
+winget install -e --id Valve.Steam
+
 winget install -e --id PlayStation.PlayStationAccessories
 
 winget install --id Spotify.Spotify
