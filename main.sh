@@ -31,3 +31,8 @@ source ~/.bashrc
 
 sudo apt update
 sudo apt install gh
+
+# Config Git
+
+git config --global user.name "Pedro Lucena"
+git config --global user.email "pedrolucena.dev@gmail.com"
