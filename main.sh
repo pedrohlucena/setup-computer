@@ -32,6 +32,10 @@ source ~/.bashrc
 sudo apt update
 sudo apt install gh
 
+# `gh` login
+
+gh auth login
+
 # Config Git
 
 git config --global user.name "Pedro Lucena"
