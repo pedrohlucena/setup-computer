@@ -27,3 +27,5 @@
 [] Set Google Chrome as default browser
 
 [] Enable "sudo" on System > Advanced > Enable sudo https://www.google.com/search?q=how+enable+sudo+windows
+
+[] Set the refresh rate for each monitor
