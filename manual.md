@@ -33,3 +33,5 @@
 [] Set keyboard color (Steelseries GG)
 
 [] Set headset color (Razer Synapse)
+
+[] Uninstall Copilot
