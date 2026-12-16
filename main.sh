@@ -10,6 +10,14 @@ nvm install 24.14.0
 
 # Install Docker https://docs.docker.com/engine/install/ubuntu/#installation-methods
 
+# Configure Docker Permissions in WSL
+
+sudo apt install util-linux-extra
+
+sudo groupadd -f docker
+sudo usermod -aG docker "$USER"
+newgrp docker
+
 # Branch name terminal
 cat <<'EOF' >> ~/.bashrc
 
