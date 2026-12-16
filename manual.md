@@ -16,7 +16,6 @@
 - Firefox
 - Terminal
 - Pomotroid
-- Terminal
 - Slack
 - ... (Others)
 
@@ -51,3 +50,5 @@
     [] Disable QUIC/HTTP3 scanning
 
 [] Config Monitors Brightness
+
+[] Droidcam for OBS
