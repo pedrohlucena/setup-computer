@@ -37,3 +37,5 @@
 [] Uninstall Copilot
 
 [] Download and install AMDS (Apple Mobile Device Support) https://droidcam.app/help
+
+[] Install Gigabyte Control Center available updates
