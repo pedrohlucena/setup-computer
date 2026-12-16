@@ -51,4 +51,4 @@
 
 [] Config Monitors Brightness
 
-[] Droidcam for OBS
+[] Install the DroidCam Plugin for OBS Studio
