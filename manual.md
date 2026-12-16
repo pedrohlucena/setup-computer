@@ -31,3 +31,5 @@
 [] Set the refresh rate for each monitor
 
 [] Set keyboard color (Steelseries GG)
+
+[] Set headset color (Razer Synapse)
