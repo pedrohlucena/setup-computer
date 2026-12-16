@@ -41,6 +41,10 @@ gh auth login
 git config --global user.name "Pedro Lucena"
 git config --global user.email "pedrolucena.dev@gmail.com"
 
+# `eas-cli` login
+
+npx eas-cli login
+
 ## Set Up Android Development in WSL with Mirrored Networking and Windows ADB
 
 Set-Content "$env:USERPROFILE\.wslconfig" "[wsl2]`nnetworkingMode=mirrored"
