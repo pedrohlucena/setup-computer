@@ -35,3 +35,5 @@
 [] Set headset color (Razer Synapse)
 
 [] Uninstall Copilot
+
+[] Download and install AMDS (Apple Mobile Device Support) https://droidcam.app/help
