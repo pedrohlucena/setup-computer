@@ -8,7 +8,7 @@
 
 [] Set Up Task Bar
 
-[] Set up Gmail Accounts at Chrome
+[] Add e-mails to web browser
 
 [] Set Up Startup Apps
 - Gerenciador de tarefas
