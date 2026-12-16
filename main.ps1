@@ -61,3 +61,5 @@ Set-Service w32time -StartupType Automatic
 w32tm /resync
 
 DisplaySwitch.exe /extend
+
+Set-Service w32time -StartupType Automatic # Run Windows PowerShell as Administrator
