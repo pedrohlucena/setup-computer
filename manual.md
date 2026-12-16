@@ -45,3 +45,7 @@
 [] Pin Git repositories to Quick access in Windows File Explorer
 
 [] Restore OBS Studio from backup
+
+[] If you use Norton 360 for Gamers:
+    [] Add C:\Riot Games and C:\Program Files\Riot Vanguard to the antivirus exclusion list
+    [] Disable QUIC/HTTP3 scanning
