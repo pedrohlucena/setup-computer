@@ -40,3 +40,25 @@ gh auth login
 
 git config --global user.name "Pedro Lucena"
 git config --global user.email "pedrolucena.dev@gmail.com"
+
+## Set Up Android Development in WSL with Mirrored Networking and Windows ADB
+
+Set-Content "$env:USERPROFILE\.wslconfig" "[wsl2]`nnetworkingMode=mirrored"
+
+wsl --shutdown
+& "$env:LOCALAPPDATA\Android\Sdk\platform-tools\adb.exe" start-server
+
+export ANDROID_HOME="$HOME/Android/Sdk"
+export PATH="$ANDROID_HOME/platform-tools:$ANDROID_HOME/cmdline-tools/latest/bin:$PATH"
+export ADB_SERVER_SOCKET=tcp:127.0.0.1:5037
+
+source ~/.bashrc
+
+sudo apt install -y openjdk-17-jdk unzip
+
+sdkmanager --licenses
+sdkmanager "platforms;android-37.0" "build-tools;37.0.0" "ndk;27.1.12297006"
+
+wslinfo --networking-mode
+
+adb devices
