@@ -39,6 +39,8 @@ winget install -e --id Elgato.Studio
 
 winget install --id dev47apps.DroidCam
 
+winget install --id ByteDance.CapCut -e
+
 # Play
 
 winget install -e --id Valve.Steam
