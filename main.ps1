@@ -45,6 +45,8 @@ winget install --id ByteDance.CapCut -e
 
 winget install -e --id Valve.Steam
 
+winget install -e --id EpicGames.EpicGamesLauncher
+
 winget install -e --id PlayStation.PlayStationAccessories
 
 winget install --id Spotify.Spotify
